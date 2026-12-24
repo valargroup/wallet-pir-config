@@ -13,6 +13,10 @@
     {
       "label": "Zcash Labs Wallet PIR",
       "url": "https://rpc.fastz.cash"
+    },
+    {
+      "label": "Valargroup (iPhone 0.0.73 and older apps)",
+      "url": "https://wallet-pir.valargroup.dev/v12"
     }
   ]
 }
